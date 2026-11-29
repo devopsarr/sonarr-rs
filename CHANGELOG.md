@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.1.2 (2026-11-29)
+
+## What's Changed
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.16.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/10
+* fix(deps): update dependency sonarr/sonarr to v4.0.16.2944 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/12
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.18.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/13
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.19.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/14
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.20.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/15
+* chore: add files for relase please v4 migration by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/16
+* fix(deps): update dependency sonarr/sonarr to v4.0.17.2952 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/17
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.21.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/18
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.22.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/19
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.23.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/20
+* fix(deps): update dependency sonarr/sonarr to v4.0.18.2971 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/21
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.25.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/22
+* fix(deps): update dependency sonarr/sonarr to v4.0.19.2979 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/23
+* fix(deps): update dependency sonarr/sonarr to v4.0.20.3014 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/24
+* fix(deps): update dependency sonarr/sonarr to v4.0.20.3014 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/25
+* chore: align-versions by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/26
+* chore: edit changelog type to github by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/27
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.28.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/28
+
+
+**Full Changelog**: https://github.com/devopsarr/sonarr-rs/compare/sonarr-v0.1.1...sonarr-v0.1.2
+
 ## [0.1.1](https://github.com/devopsarr/sonarr-rs/compare/v0.1.0...v0.1.1) (2025-09-02)
 
 
