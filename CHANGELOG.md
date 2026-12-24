@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.3 (2026-12-24)
+
+## What's Changed
+* fix(deps): update dependency radarr/radarr to v7.1.2.11103 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/29
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.29.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-rs/pull/31
+
+
+**Full Changelog**: https://github.com/devopsarr/sonarr-rs/compare/sonarr-v0.1.2...sonarr-v0.1.3
+
 ## 0.1.2 (2026-11-29)
 
 ## What's Changed
